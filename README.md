@@ -13,6 +13,7 @@ An interactive browser-based **3D Pressurized Water Reactor (PWR)** nuclear powe
 | :--- | :--- | :--- |
 | **V1 (Orijinal)** | [`pwr-santral-optimize.html`](pwr-santral-optimize.html) | Optimize edilmiş temel PWR simülasyonu; fizik motoru, 3D kontrol odası ve kaza raporu orijinal olarak korunur. |
 | **V2 Pro / Eğitim** | [`pwr-santral-v2.html`](pwr-santral-v2.html) | V1’in mevcut fizik motoru ve 3D ortamını temel alan gelişmiş sürüm; AFW, LPSI, containment spray, steam dump/bypass ve türbin overspeed koruması ekler. |
+| **PS4 Pro** | [`pwr-santral-ps4.html`](pwr-santral-ps4.html) | V1 tabanlı, PS4 Pro web tarayıcısı ve DualShock 4 için uyarlanmış sürüm. |
 
 V2, kontrol odası panellerine AFW pompası/vanası, LPSI, containment spray pompası/valfi ve steam bypass kontrolleri ile Türkçe hover açıklamaları; güncellenmiş `P` operasyon prosedürü; türbin aşırı devri ve muhafaza/hidrojen durumu göstergeleri ekler.
 
@@ -41,6 +42,12 @@ Since the entire simulation is packaged into a standalone HTML file (`pwr-santra
 | **Left Click / E** | Press button or open valve |
 | **Right Click / Q** | Throttle / close valve |
 | **P** | Toggle operational procedure overlay |
+| **DualShock 4 Left Stick** | Walk around the control room |
+| **DualShock 4 Right Stick** | Look around |
+| **Cross (X)** | Jump |
+| **Square / R1** | Press a button or open a valve |
+| **Circle / L1** | Throttle / close a valve |
+| **Options** | Toggle operational procedure overlay |
 
 ---
 
