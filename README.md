@@ -7,6 +7,17 @@ An interactive browser-based **3D Pressurized Water Reactor (PWR)** nuclear powe
 
 ---
 
+## 🧪 Sürümler
+
+| Sürüm | Dosya | Açıklama |
+| :--- | :--- | :--- |
+| **V1 (Orijinal)** | [`pwr-santral-optimize.html`](pwr-santral-optimize.html) | Optimize edilmiş temel PWR simülasyonu; fizik motoru, 3D kontrol odası ve kaza raporu orijinal olarak korunur. |
+| **V2 Pro / Eğitim** | [`pwr-santral-v2.html`](pwr-santral-v2.html) | V1’in mevcut fizik motoru ve 3D ortamını temel alan gelişmiş sürüm; AFW, LPSI, containment spray, steam dump/bypass ve türbin overspeed koruması ekler. |
+
+V2, kontrol odası panellerine AFW pompası/vanası, LPSI, containment spray pompası/valfi ve steam bypass kontrolleri ile Türkçe hover açıklamaları; güncellenmiş `P` operasyon prosedürü; türbin aşırı devri ve muhafaza/hidrojen durumu göstergeleri ekler.
+
+---
+
 ## 🚀 How to Run
 
 Since the entire simulation is packaged into a standalone HTML file (`pwr-santral-optimize.html`), no build tools or dependencies are required:
